@@ -39,12 +39,12 @@ Click inside the game once so it receives keyboard input.
 
 | Path | Contents |
 |---|---|
-| `Assets/Scripts/Core` | GameManager, ObjectPooler, AudioManager, ControlsConfig, GameInput, SpriteFrameAnimator |
-| `Assets/Scripts/Player` | PlayerController, PlayerCombat, PlayerHealth |
-| `Assets/Scripts/Enemies` | EnemyAI |
-| `Assets/Scripts/Combat` | Projectile, Grenade, Explosion, Health, DeathEffects |
-| `Assets/Scripts/Levels` | Camera, checkpoints, spawners, pickups, parallax, goal |
-| `Assets/Scripts/UI` | Main menu, HUD, UI factory |
+| `Assets/Core` | GameManager, ObjectPooler, AudioManager, ControlsConfig, GameInput, SpriteFrameAnimator |
+| `Assets/Player` | PlayerController, PlayerCombat, PlayerHealth |
+| `Assets/Enemies` | EnemyAI |
+| `Assets/Combat` | Projectile, Grenade, Explosion, Health, DeathEffects |
+| `Assets/Levels` | Camera, checkpoints, spawners, pickups, parallax, goal |
+| `Assets/UI` | Main menu, HUD, UI factory |
 | `Assets/Editor/MilestoneBuilder.cs` | Builds prefabs and scenes (menu **Iron Frontier > Build Milestone 1**) |
 | `Assets/Art` | Original pixel-art sprites (characters, enemies, weapons, effects, environment) |
 
@@ -65,6 +65,10 @@ Unity.exe -batchmode -quit -projectPath . -executeMethod WebGLBuildTool.Build -l
 ## Roadmap
 
 Jungle level with tank and helicopter, more weapons (sniper, rocket, grenade launcher), a city level with a phased boss and health bar, and a final underground level.
+
+## Web version
+
+`web/index.html` is a faithful HTML5 port of this game (same level, rules and controls), so it runs instantly in any browser and powers the [Hugging Face Space](https://huggingface.co/spaces/Saadullah11011/iron-frontier). Open the file locally to play offline.
 
 ## Author
 
