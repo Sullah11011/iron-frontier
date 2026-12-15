@@ -4,6 +4,8 @@ A 2D side-scrolling military run-and-gun made in **Unity 6 (C#)**, in the spirit
 
 **[Play it in your browser on Hugging Face](https://huggingface.co/spaces/Saadullah11011/iron-frontier)**
 
+**[Download the Android app (APK)](https://github.com/Sullah11011/iron-frontier/raw/main/android/IronFrontier.apk)**: on-screen touch controls, works offline, Android 7 and newer.
+
 ![Iron Frontier screenshot](docs/screenshot.png)
 
 ## Controls
@@ -34,6 +36,12 @@ Click inside the game once so it receives keyboard input.
 **Systems:** GameManager (lives, score, pause, win/lose), object pooling for bullets, grenades and explosions, a follow camera with look-ahead and shake, a save system for high score and unlocked levels, an audio manager, and rebindable controls.
 
 **UI (built from code with TextMeshPro):** main menu with level select and settings (volume sliders, key list), HUD (portrait, health bar, lives, score, weapon, ammo, grenades), pause, game over and mission complete screens.
+
+## Android app
+
+[`android/IronFrontier.apk`](android/IronFrontier.apk) is a signed Android build of this game with on-screen touch controls. It runs the same HTML5 port as the browser version, full screen and offline.
+
+To install it, download the APK on your phone and tap it. The first time, Android asks you to allow installs from that app (for example Chrome or Files).
 
 ## Project layout
 
